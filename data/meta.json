@@ -1,0 +1,55 @@
+{
+ "source": "GenRank.com",
+ "source_url": "https://www.genrank.com/ko-kr/contest",
+ "language": "ko",
+ "api_base": "https://www.genrank.com/api/v2",
+ "built_at": "2026-12-21T16:50:01+09:00",
+ "week_start": "2026-12-20",
+ "week_end": "2026-12-26",
+ "week_number": "2026-52",
+ "methodology_version": "7.2",
+ "mentions_window": "4w",
+ "demo": false,
+ "calls": 0,
+ "default_graduation_date": "2027-02-05",
+ "models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver"
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver"
+  }
+ ],
+ "category_count": 622,
+ "region_total": 84,
+ "leaf_count": 8,
+ "region_count": 75,
+ "question_count": 549,
+ "entity_count": 4392,
+ "pages": 5507,
+ "base": "/last-uniform"
+}
