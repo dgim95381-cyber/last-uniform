@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" style="padding-bottom:.4rem">
+  <p class="kicker">{{ region.full_name }} · {{ leaf.name_ko }} · 측정 주 {{ meta.week_start }}</p>
+  <h1 style="font-size:clamp(1.9rem,7vw,3rem)">{{ region.name_ko }} {{ leaf.name_ko }}<br>AI 추천 후보</h1>
+  <p class="lead">{{ meta.week_start }} 주에 AI 서비스 {{ models_count }}곳에 “{{ question.text }}”를 물었을 때, 답변에 이름이 나온 <strong>{{ region.name_ko }} {{ leaf.name_ko }} {{ entities|length }}곳</strong>입니다. 이번 주 답변에서 이름을 낸 AI가 많은 순, {{ window_label }} 언급이 많은 순으로 정리했으며 품질·판매 순위는 아닙니다.</p>
+  {% if question.provisional %}<p class="notice">이 동네·업종은 GenRank.com에서 아직 정식 순위 공개 전(임시 측정) 단계입니다. 공개 API로 결과를 읽을 수 있어 같은 기준으로 보여 주며, 정식 지역 점수·순위는 <a href="{{ leaf.region_genrank_url }}" target="_blank" rel="noopener">GenRank.com 업종×지역 페이지 ↗</a>에서 볼 수 있습니다.</p>{% endif %}
+  <div class="chip-row">
+    <a class="chip" href="{{ region.href }}">← {{ region.name_ko }} 졸업식 준비표</a>
+    <a class="chip" href="{{ question.href }}">질문·답변 전체</a>
+    <a class="chip" href="{{ leaf.href }}">{{ leaf.name_ko }} 업종 안내</a>
+    <a class="chip" href="{{ question.genrank_url }}" target="_blank" rel="noopener">GenRank.com 질문 페이지 ↗</a>
+    <a class="chip" href="{{ leaf.region_genrank_url }}" target="_blank" rel="noopener">GenRank.com 업종×지역 페이지 ↗</a>
+  </div>
+</section>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>순서</th><th>가게</th><th class="num">AI {{ models_count }}곳 중</th><th class="num">{{ window_label }} 언급</th><th class="num">{{ window_label }} 평균 위치</th><th>자료</th></tr></thead>
+  <tbody>
+  {% for e in entities %}
+    <tr>
+      <td class="num">{{ "%02d"|format(loop.index) }}</td>
+      <td><a class="cand-name" href="{{ e.href }}">{{ e.name }}</a>
+        <div class="cand-meta">AI별: {% for m in e.by_model %}{{ m.name }}{% if m.named %} ✓{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+        {% if e.citations %}<div class="cand-meta">함께 인용된 출처: {% for c in e.citations[:3] %}{{ c.domain }}{% if not loop.last %}, {% endif %}{% endfor %}</div>{% endif %}
+      </td>
+      <td class="num">{{ e.named_count }}곳</td>
+      <td class="num">{{ e.mentions_4w }}회</td>
+      <td class="num">{{ e.mean_rank_4w if e.mean_rank_4w is not none else '—' }}</td>
+      <td><a href="{{ e.genrank_url }}" target="_blank" rel="noopener">GenRank ↗</a><br><a href="{{ e.href }}">이 페이지</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="small">평균 위치 = 이름이 나온 답변 안에서 몇 번째로 언급됐는지의 평균(낮을수록 앞) · 측정 주 {{ meta.week_start }} ~ {{ meta.week_end }} (제{{ meta.week_number }}주) · 방법론 v{{ meta.methodology_version }} · 질문 “{{ question.text }}” · AI 서비스 {{ models_count }}곳: {% for m in models %}{{ m.name }}{% if not loop.last %}, {% endif %}{% endfor %} · 출처: GenRank.com</p>
+
+<section class="prose" aria-label="이 동네의 다른 업종">
+  <div class="sec-head"><span class="no">→</span><h2>{{ region.name_ko }}의 다른 준비 업종</h2></div>
+  <div class="chip-row">
+    {% for l in region.measured_leaves %}<a class="chip{% if l.key == leaf.key %} is-active{% endif %}" href="{{ l.href }}">{{ l.name_ko }}<span class="n">{{ l.count }}</span></a>{% endfor %}
+  </div>
+  <p class="small">측정 업종이 더 많은 옆 동네: <a href="{{ base }}/r/">동네 목록</a> · <a href="{{ base }}/about/">데이터를 읽는 법</a></p>
+</section>
+{% endblock %}

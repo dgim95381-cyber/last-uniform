@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" style="padding-bottom:.6rem">
+  <p class="kicker">전국 {{ region_count }}곳 · {{ meta.week_start }} 측정</p>
+  <h1 style="font-size:clamp(2.1rem,8vw,3.4rem)">동네별 졸업식 준비표</h1>
+  <p class="lead">동네 이름을 고르면 그 동네의 이번 주 준비표로 갑니다. 옆 숫자는 이 준비표에 담긴 준비 업종 수예요.</p>
+</section>
+{% for sido, items in region_groups %}
+<div class="sido-block">
+  <h3>{{ sido }}</h3>
+  <ul class="link-list">
+    {% for r in items %}<li><a href="{{ r.href }}">{{ r.name_ko }}</a> <span class="n">{{ r.measured }}</span></li>{% endfor %}
+  </ul>
+</div>
+{% endfor %}
+<p class="small" style="margin-top:1.2rem">측정 업종이 아직 없는 동네는 준비표에 안내가 나옵니다. <a href="{{ base }}/">졸업식 준비표 만들기</a>로 돌아가기</p>
+{% endblock %}

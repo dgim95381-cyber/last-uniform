@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" aria-labelledby="region-title" style="padding-bottom:.6rem">
+  <p class="kicker">{{ district_label }} · {{ meta.week_start }} 측정 · {{ meta.week_number }}주</p>
+  <h1 id="region-title" style="font-size:clamp(2.1rem,8vw,3.6rem)">{{ region.name_ko }} 졸업식 준비표</h1>
+  <p class="lead">교복 마지막 날, 헤어·꽃다발·사진관·가족 식사까지 — <strong>AI 6곳이 이번 주 답변에 이름을 올린 {{ region.name_ko }}의 곳</strong>으로 졸업식 날짜에 맞춰 준비합니다.</p>
+  <p class="notice" id="fresh-fail" hidden>최신 측정 주를 확인하지 못했어요. 느린 연결이나 오프라인이어도 화면은 저장해 둔 <strong>{{ meta.week_start }}</strong> 측정본 그대로 쓸 수 있습니다. <button class="btn btn-ghost" type="button" id="fresh-retry" onclick="location.reload()" style="min-height:0;padding:.25rem .5rem;font-size:.78rem">다시 확인</button></p>
+  <p class="fresh-banner" id="fresh-banner" hidden></p>
+  <p class="error-box" id="plan-error" hidden></p>
+  <p class="error-box" id="date-error" hidden></p>
+</section>
+
+<div class="plan-head" id="plan-top">
+  <div class="who">
+    <div class="sub"><span id="head-date">{{ default_date_long }}</span> · <span id="head-dday">{{ default_dday_text }}</span></div>
+  </div>
+  <div class="count">정한 곳 <b id="chosen-count">0</b>곳 · 측정 주 {{ meta.week_start }}~{{ meta.week_end }}</div>
+</div>
+
+<div class="plan-tools">
+  <div class="row">
+    <label for="plan-date">졸업식 날짜 바꾸기</label>
+    <input type="date" id="plan-date" value="{{ default_date }}" min="2026-12-21" max="2028-02-29">
+  </div>
+  <div class="row">
+    <label>누가 준비하나요</label>
+    <div class="role-pick" role="radiogroup" aria-label="준비하는 사람">
+      <label><input type="radio" name="plan-role" value="student" checked> 나(졸업생)</label>
+      <label><input type="radio" name="plan-role" value="parent"> 부모님(우리 아이)</label>
+    </div>
+  </div>
+  <div class="btn-row">
+    <button class="btn" type="button" id="btn-ics">.ics 캘린더에 넣기</button>
+    <button class="btn btn-ghost" type="button" id="btn-card">준비표 이미지로 저장</button>
+    <button class="btn btn-ghost" type="button" id="btn-copy">이 준비표 링크 복사</button>
+  </div>
+</div>
+
+<section aria-label="이 동네에서 측정한 업종" style="margin-top:1.1rem">
+  {% if region.measured_leaves %}
+  <div class="chip-row">
+    {% for l in region.measured_leaves %}<a class="chip" href="{{ l.href }}">{{ l.name_ko }}<span class="n">{{ l.count }}</span></a>{% endfor %}
+    <a class="chip" href="{{ region.genrank_url }}" target="_blank" rel="noopener">GenRank.com {{ region.name_ko }} 전체 ↗</a>
+  </div>
+  {% else %}
+  <div class="slot-empty">이 동네에서 측정된 준비 업종이 아직 없어요. <a href="{{ base }}/r/">다른 동네 준비표</a>를 보거나 <a href="{{ region.genrank_url }}" target="_blank" rel="noopener">GenRank.com {{ region.name_ko }} 페이지</a>에서 측정 업종을 확인해 보세요.</div>
+  {% endif %}
+</section>
+
+<div class="slots" id="slots">
+{% for slot in slots_present %}
+  <article class="slot{% if slot.is_day %} is-day{% endif %}" id="slot-{{ slot.id }}" data-slot="{{ slot.id }}" data-d-minus="{{ slot.d_minus }}" data-order-student="{{ slot.order.student }}" data-order-parent="{{ slot.order.parent }}" style="order:{{ slot.order.student }}">
+    <div class="when">
+      <span class="dday">{{ slot.dday_text }}</span>
+      <span class="when-date">{{ slot.date_text }}</span>
+    </div>
+    <div class="slot-body">
+      <h3 class="slot-title" data-title-student="{{ slot.titles.student }}" data-title-parent="{{ slot.titles.parent }}">{{ slot.titles.student }}</h3>
+      <p class="slot-note" data-note-student="{{ slot.notes.student }}" data-note-parent="{{ slot.notes.parent }}">{{ slot.notes.student }}</p>
+
+      {% if slot.is_day %}
+        <ul class="checklist">
+          {% for c in slot.checklist %}
+          <li><label><input type="checkbox" data-check="{{ c.id }}"><span>{{ c.label }}</span></label></li>
+          {% endfor %}
+        </ul>
+        <div class="my-picks" id="my-picks" aria-live="polite"><p class="small" style="margin:0">아직 정한 곳이 없어요. 위 준비표에서 후보를 보고 "정함" 도장을 눌러 보세요.</p></div>
+      {% else %}
+        {% if slot.groups %}
+          {% for g in slot.groups %}
+          <div class="leaf-group">
+            <div class="leaf-title"><span>{{ g.leaf.name_ko }} · 후보 {{ g.leaf.count }}곳</span><a href="{{ g.leaf.href }}">전체 보기 →</a></div>
+            <ol class="cands">
+              {% for e in g.entities %}
+              <li class="cand">
+                <div class="cand-info">
+                  <span class="cand-num">{{ "%02d"|format(loop.index) }}</span><a class="cand-name" href="{{ e.href }}">{{ e.name }}</a>
+                  <div class="cand-meta">AI {{ e.models_total }}곳 중 <span class="strong">{{ e.named_count }}곳</span>이 이번 주 답변에 이름을 냄 · {{ window_label }} <span class="strong">{{ e.mentions_4w }}</span>회 언급{% if e.mean_rank_4w is not none %} · {{ window_label }} 평균 위치 {{ e.mean_rank_4w }}{% endif %}{% if e.score %} · GenRank 점수 {{ e.score }}{% endif %}</div>
+                  <div class="cand-links">
+                    <a href="{{ e.genrank_url }}" target="_blank" rel="noopener">GenRank.com 가게 페이지 ↗</a>
+                    <a href="{{ g.leaf.question_href }}">질문과 답변</a>
+                  </div>
+                  <details class="more">
+                    <summary>AI별로 보기 · 인용 출처 {{ e.citations|length }}곳</summary>
+                    <div class="more-body">
+                      <div class="model-rows">
+                        {% for m in e.by_model %}
+                        <div class="model-row"><span>{{ m.name }}</span>{% if m.named %}<span class="yes">이번 주 이름 나옴{% if m.mentions_4w %} · {{ window_label }} {{ m.mentions_4w }}회{% endif %}</span>{% else %}<span class="no">이번 주 이름 없음</span>{% endif %}<span class="no">{{ window_label }} 답변 {{ m.trials }}번</span></div>
+                        {% endfor %}
+                      </div>
+                      {% if e.citations %}
+                      <div>이 가게가 나온 답변이 함께 인용한 곳:</div>
+                      <ul class="cit-list">{% for c in e.citations %}<li><a href="{{ c.url }}" target="_blank" rel="noopener nofollow">{{ c.domain }}</a>{% if c.title %} — {{ c.title }}{% endif %}</li>{% endfor %}</ul>
+                      {% else %}<div class="small">이 가게가 나온 답변에는 인용 링크가 없었어요.</div>{% endif %}
+                      <p class="small" style="margin:.35rem 0 0">질문: “{{ g.leaf.question_text }}” · 측정 주 {{ meta.week_start }} · <a href="{{ g.leaf.genrank_question_url }}" target="_blank" rel="noopener">GenRank.com 질문 페이지 ↗</a></p>
+                    </div>
+                  </details>
+                </div>
+                <div class="cand-side">
+                  <button class="stamp-btn" type="button" aria-pressed="false" data-slot="{{ slot.id }}" data-leaf="{{ g.leaf.key }}" data-entity="{{ e.slug }}" data-entity-name="{{ e.name }}"><span class="stamp-label">정함</span></button>
+                </div>
+              </li>
+              {% endfor %}
+            </ol>
+          </div>
+          {% endfor %}
+        {% else %}
+          <div class="slot-empty"><strong>{{ region.name_ko }}에서는 {{ slot.leaves_text }} 업종이 아직 측정되지 않았어요.</strong> 이 칸은 비워 두고, 방문 전에 <a href="{{ region.genrank_url }}" target="_blank" rel="noopener">GenRank.com {{ region.name_ko }} 페이지</a>나 지도를 확인하세요. <a href="{{ base }}/r/">다른 동네 준비표 보기 →</a></div>
+        {% endif %}
+      {% endif %}
+    </div>
+  </article>
+{% endfor %}
+</div>
+
+<section class="prose" aria-label="이 준비표에 대하여" style="margin-top:2rem">
+  <div class="sec-head"><span class="no">†</span><h2>이 준비표를 읽는 법</h2></div>
+  <ul>
+    <li>후보는 <strong>GenRank.com 지역 지수</strong>({{ meta.week_start }} 주 측정, 방법론 v{{ meta.methodology_version }})의 그 동네 질문 답변에서 <strong>이번 주 이름을 낸 AI가 많은 순 → {{ window_label }} 언급이 많은 순 → 답변 내 평균 위치가 앞선 순</strong>으로 정리한 것입니다. AI 6곳이 모두 같은 곳을 부르지 않을 수 있어 <strong>몇 곳이 불렀는지</strong>를 함께 보여 줍니다. GenRank.com의 공식 지역 점수·순위는 각 동네·업종 페이지에서 볼 수 있습니다.</li>
+    <li>숫자는 <strong>AI 답변에 이름이 나온 횟수</strong>입니다. 품질·판매 순위가 아니며 GenRank.com의 추천이나 보증이 아닙니다. 예약 가능 여부·가격·영업시간은 직접 확인하세요.</li>
+    <li>날짜를 바꾸면 모든 D-day가 다시 계산됩니다. "정함" 도장과 체크박스는 이 브라우저에만 저장됩니다.</li>
+  </ul>
+  <p class="small">GenRank.com에서 보는 동네 전체 업종: <a href="{{ region.genrank_url }}" target="_blank" rel="noopener">GenRank.com /ko-kr/r/{{ region.slug }} ↗</a> · 자료: <a href="{{ base }}/q/">질문별 페이지</a> · <a href="{{ base }}/about/">만든 이야기와 면책</a></p>
+</section>
+
+<script type="application/json" id="plan-data">{{ plan_json|safe }}</script>
+{% endblock %}

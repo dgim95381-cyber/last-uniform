@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <p class="kicker">404 · 길을 잃었어요</p>
+  <h1 style="font-size:clamp(2rem,8vw,3.4rem)">이 주소에는<br>준비표가 없어요</h1>
+  <p class="lead">동네 이름이나 주소가 바뀌었을 수 있어요. 아래에서 다시 찾아보세요.</p>
+  <div class="btn-row">
+    <a class="btn" href="{{ base }}/">졸업식 준비표 만들기</a>
+    <a class="btn btn-ghost" href="{{ base }}/r/">동네 목록</a>
+  </div>
+</section>
+{% endblock %}

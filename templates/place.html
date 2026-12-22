@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" style="padding-bottom:.4rem">
+  <p class="kicker">{{ region.full_name }} · {{ leaf.name_ko }} · 측정 주 {{ meta.week_start }}</p>
+  <h1 style="font-size:clamp(1.8rem,6.4vw,2.7rem)">{{ entity.name }}</h1>
+  <p class="lead"><strong>{{ region.name_ko }} {{ leaf.name_ko }}</strong> 질문 “{{ question.text }}”에 대한 {{ meta.week_start }} 주 AI 답변에서, AI {{ entity.models_total }}곳 중 <strong>{{ entity.named_count }}곳</strong>이 이 가게 이름을 냈고 {{ window_label }} 답변 {{ entity.trials_4w }}번 가운데 <strong>{{ entity.mentions_4w }}번</strong> 언급됐습니다. 품질·판매 순위는 아닙니다.</p>
+  {% if question.provisional %}<p class="notice">이 동네·업종은 GenRank.com에서 아직 정식 순위 공개 전(임시 측정) 단계입니다. 정식 지역 점수·순위는 <a href="{{ leaf.genrank_url }}/r/{{ region.slug }}" target="_blank" rel="noopener">GenRank.com 업종×지역 페이지 ↗</a>에서 볼 수 있습니다.</p>{% endif %}
+  <div class="chip-row">
+    <a class="chip" href="{{ region.href }}">← {{ region.name_ko }} 졸업식 준비표</a>
+    <a class="chip" href="{{ leaf_region.href }}">{{ region.name_ko }} {{ leaf.name_ko }} 후보 전체</a>
+    <a class="chip" href="{{ question.href }}">질문·답변</a>
+    <a class="chip" href="{{ entity.genrank_url }}" target="_blank" rel="noopener">GenRank.com 가게 페이지 ↗</a>
+    <a class="chip" href="{{ leaf.genrank_url }}" target="_blank" rel="noopener">GenRank.com {{ leaf.name_ko }} 업종 ↗</a>
+  </div>
+</section>
+
+<section aria-label="AI별 내역">
+  <div class="sec-head"><span class="no">01</span><h2>AI 서비스별로</h2></div>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>AI 서비스</th><th>이번 주 답변</th><th class="num">이번 주 언급</th><th class="num">{{ window_label }} 답변</th><th class="num">{{ window_label }} 언급</th></tr></thead>
+    <tbody>
+    {% for m in entity.by_model %}
+      <tr>
+        <td>{{ m.name }}</td>
+        <td>{% if m.named %}<span class="yes" style="color:var(--stamp);font-weight:700">이름 나옴</span>{% else %}이름 없음{% endif %}</td>
+        <td class="num">{{ m.mentions if m.named else '—' }}</td>
+        <td class="num">{{ m.trials }}</td>
+        <td class="num">{{ m.mentions_4w if (m.mentions_4w is defined and m.mentions_4w is not none) else '—' }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="small">측정 주 {{ meta.week_start }} ~ {{ meta.week_end }} · 방법론 v{{ meta.methodology_version }} · AI 서비스 {{ entity.models_total }}곳 {{ model_names }}</p>
+</section>
+
+<section aria-label="인용 출처">
+  <div class="sec-head"><span class="no">02</span><h2>이 이름이 나온 답변이 함께 인용한 곳</h2></div>
+  {% if entity.citations %}
+  <ul class="cit-list" style="font-size:.92rem">
+    {% for c in entity.citations %}<li><a href="{{ c.url }}" target="_blank" rel="noopener nofollow">{{ c.domain }}</a>{% if c.title %} — {{ c.title }}{% endif %}{% if c.responses %} <span class="small">(답변 {{ c.responses }}개)</span>{% endif %}</li>{% endfor %}
+  </ul>
+  <p class="small">GenRank.com은 AI 답변이 어떤 출처를 인용했는지도 셉니다. 출처가 링크인 것은 AI가 그 글을 참고해 답을 만들었다는 뜻이고, 가게의 품질을 뜻하지 않습니다.</p>
+  {% else %}
+  <p class="slot-empty">이 가게 이름이 나온 답변에는 인용 링크가 없었어요.</p>
+  {% endif %}
+</section>
+
+<section aria-label="쓰이는 곳">
+  <div class="sec-head"><span class="no">03</span><h2>이 곳이 쓰이는 준비 단계</h2></div>
+  <ul class="link-list">
+    {% for s in entity.slots %}<li><a href="{{ region.href }}#slot-{{ s.id }}">{{ s.title }}</a> <span class="n">{{ s.dday }} · {{ s.date }}</span></li>{% endfor %}
+  </ul>
+  <p class="small">질문 원문: “{{ question.text }}” · <a href="{{ question.genrank_url }}" target="_blank" rel="noopener">GenRank.com 질문 페이지 ↗</a> · <a href="{{ leaf.genrank_url }}" target="_blank" rel="noopener">업종 페이지 ↗</a> · <a href="{{ region.genrank_url }}" target="_blank" rel="noopener">{{ region.name_ko }} 지역 페이지 ↗</a></p>
+</section>
+{% endblock %}

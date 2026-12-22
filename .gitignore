@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+data/verify.json
+site/
+.env
+.env.*
+.DS_Store

@@ -1,0 +1,7132 @@
+{
+ "meta": {
+  "source": "GenRank.com",
+  "source_url": "https://www.genrank.com/ko-kr/contest",
+  "language": "ko",
+  "api_base": "https://www.genrank.com/api/v2",
+  "built_at": "2026-12-21T16:10:45+09:00",
+  "week_start": "2026-12-20",
+  "week_end": "2026-12-26",
+  "week_number": "2026-52",
+  "methodology_version": "7.2",
+  "demo": true,
+  "demo_note": "화면·링크 점검용 데모입니다. 가게 이름 일부는 2026-12-21 공개 지역 페이지에서 옮겼고, AI별 수치·인용은 화면 시험용입니다. 실제 제출용은 API 키로 다시 빌드합니다.",
+  "calls": 0,
+  "default_graduation_date": "2027-02-05",
+  "models": [
+   {
+    "model_id": "openai/gpt-6-luna",
+    "name": "ChatGPT",
+    "provider": "OpenAI"
+   },
+   {
+    "model_id": "naver/ai-briefing",
+    "name": "네이버 AI 브리핑",
+    "provider": "Naver"
+   },
+   {
+    "model_id": "anthropic/claude-haiku-5.5",
+    "name": "Claude",
+    "provider": "Anthropic"
+   },
+   {
+    "model_id": "google/gemini-3.5-flash-lite",
+    "name": "Gemini",
+    "provider": "Google"
+   },
+   {
+    "model_id": "google/ai-overviews",
+    "name": "구글 AI 개요",
+    "provider": "Google"
+   },
+   {
+    "model_id": "naver/ai-tab",
+    "name": "네이버 AI탭",
+    "provider": "Naver"
+   }
+  ]
+ },
+ "leaves": [
+  {
+   "key": "services-beauty-hair",
+   "name_ko": "미용실",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/services-beauty-hair",
+   "regions_count": 8
+  },
+  {
+   "key": "services-beauty-skincare",
+   "name_ko": "에스테틱 및 피부관리샵",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/services-beauty-skincare",
+   "regions_count": 2
+  },
+  {
+   "key": "services-beauty-nail",
+   "name_ko": "네일숍",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/services-beauty-nail",
+   "regions_count": 0
+  },
+  {
+   "key": "places-flowers",
+   "name_ko": "꽃집",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/places-flowers",
+   "regions_count": 3
+  },
+  {
+   "key": "places-photo-studio",
+   "name_ko": "사진 스튜디오",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/places-photo-studio",
+   "regions_count": 2
+  },
+  {
+   "key": "places-dining-korean",
+   "name_ko": "한식당",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/places-dining-korean",
+   "regions_count": 9
+  },
+  {
+   "key": "places-dining-best",
+   "name_ko": "맛집",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/places-dining-best",
+   "regions_count": 1
+  },
+  {
+   "key": "places-cafes",
+   "name_ko": "카페 및 베이커리",
+   "genrank_url": "https://www.genrank.com/ko-kr/c/places-cafes",
+   "regions_count": 9
+  }
+ ],
+ "regions": [
+  {
+   "id": "demo-seoul-gasan",
+   "slug": "seoul-gasan",
+   "name_ko": "가산",
+   "full_name": "서울특별시 금천구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-gasan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-gangnam",
+   "slug": "seoul-gangnam",
+   "name_ko": "강남",
+   "full_name": "서울특별시 강남구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-gangnam",
+   "measured_leaf_count": 4,
+   "questions": {
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--seoul-gangnam",
+     "text": "강남 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-gangnam",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "fe4d9d0e2d",
+       "slug": "준오헤어-강남역스퀘어점-seoul-gangnam",
+       "name": "준오헤어 강남역스퀘어점",
+       "score": 41.2,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 18,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "준오헤어 강남역스퀘어점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "준오헤어 강남역스퀘어점 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/준오헤어-강남역스퀘어점-seoul-gangnam",
+       "order": 1
+      },
+      {
+       "id": "2e03c25e16",
+       "slug": "차홍룸-강남역점-seoul-gangnam",
+       "name": "차홍룸 강남역점",
+       "score": 27.4,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 14,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "차홍룸 강남역점 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/차홍룸-강남역점-seoul-gangnam",
+       "order": 2
+      },
+      {
+       "id": "239403be0f",
+       "slug": "가르시니-강남점-seoul-gangnam",
+       "name": "가르시니 강남점",
+       "score": 18.1,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 14,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "가르시니 강남점 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "가르시니 강남점 관련 페이지 (instagram.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/가르시니-강남점-seoul-gangnam",
+       "order": 3
+      }
+     ]
+    },
+    "places-dining-korean": {
+     "slug": "places-dining-korean--seoul-gangnam",
+     "text": "강남 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--seoul-gangnam",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "fa4f161891",
+       "slug": "유니네-고깃간-seoul-gangnam",
+       "name": "유니네 고깃간",
+       "score": 33.5,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 16,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "유니네 고깃간 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "유니네 고깃간 관련 페이지 (instagram.com)",
+         "responses": 2
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "유니네 고깃간 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/유니네-고깃간-seoul-gangnam",
+       "order": 1
+      },
+      {
+       "id": "f211ba37be",
+       "slug": "강남진해물찜-seoul-gangnam",
+       "name": "강남진해물찜",
+       "score": 24.9,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 16,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "강남진해물찜 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "강남진해물찜 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "강남진해물찜 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/강남진해물찜-seoul-gangnam",
+       "order": 2
+      },
+      {
+       "id": "75fd9c3b85",
+       "slug": "청담수라간-seoul-gangnam",
+       "name": "청담수라간",
+       "score": 17.8,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 6,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "청담수라간 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "청담수라간 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "청담수라간 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/청담수라간-seoul-gangnam",
+       "order": 3
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--seoul-gangnam",
+     "text": "강남 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--seoul-gangnam",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "3901aa18f8",
+       "slug": "어퍼앤언더-seoul-gangnam",
+       "name": "어퍼앤언더",
+       "score": 29.4,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 11,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "어퍼앤언더 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "어퍼앤언더 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "어퍼앤언더 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/어퍼앤언더-seoul-gangnam",
+       "order": 1
+      },
+      {
+       "id": "dc089a87e6",
+       "slug": "센터커피-강남-seoul-gangnam",
+       "name": "센터커피 강남",
+       "score": 21.0,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 11,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "센터커피 강남 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "센터커피 강남 관련 페이지 (instagram.com)",
+         "responses": 2
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "센터커피 강남 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/센터커피-강남-seoul-gangnam",
+       "order": 2
+      },
+      {
+       "id": "91e8e38589",
+       "slug": "카페-오르-seoul-gangnam",
+       "name": "카페 오르",
+       "score": 15.6,
+       "named_count": 1,
+       "models_total": 6,
+       "mentions_4w": 5,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "카페 오르 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "카페 오르 관련 페이지 (instagram.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/카페-오르-seoul-gangnam",
+       "order": 3
+      }
+     ]
+    },
+    "places-flowers": {
+     "slug": "places-flowers--seoul-gangnam",
+     "text": "강남 꽃집 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-flowers--seoul-gangnam",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "fbaaa51a56",
+       "slug": "꽃집-플로레스-강남-seoul-gangnam",
+       "name": "꽃집 플로레스 강남",
+       "score": 19.8,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 13,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "꽃집 플로레스 강남 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "꽃집 플로레스 강남 관련 페이지 (instagram.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/꽃집-플로레스-강남-seoul-gangnam",
+       "order": 1
+      },
+      {
+       "id": "42c51fd6b4",
+       "slug": "몽블랑-플라워-seoul-gangnam",
+       "name": "몽블랑 플라워",
+       "score": 17.2,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 15,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "몽블랑 플라워 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/몽블랑-플라워-seoul-gangnam",
+       "order": 2
+      },
+      {
+       "id": "5871b42fbe",
+       "slug": "꽃배달-하랑-seoul-gangnam",
+       "name": "꽃배달 하랑",
+       "score": 11.4,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "꽃배달 하랑 관련 페이지 (naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/꽃배달-하랑-seoul-gangnam",
+       "order": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-seoul-gangdong",
+   "slug": "seoul-gangdong",
+   "name_ko": "강동",
+   "full_name": "서울특별시 강동구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-gangdong",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-gangseo",
+   "slug": "seoul-gangseo",
+   "name_ko": "강서",
+   "full_name": "서울특별시 강서구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-gangseo",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-geondae",
+   "slug": "seoul-geondae",
+   "name_ko": "건대",
+   "full_name": "서울특별시 광진구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-geondae",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-guro",
+   "slug": "seoul-guro",
+   "name_ko": "구로",
+   "full_name": "서울특별시 구로구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-guro",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-nowon",
+   "slug": "seoul-nowon",
+   "name_ko": "노원",
+   "full_name": "서울특별시 노원구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-nowon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-dobong",
+   "slug": "seoul-dobong",
+   "name_ko": "도봉",
+   "full_name": "서울특별시 도봉구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-dobong",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-mapo",
+   "slug": "seoul-mapo",
+   "name_ko": "마포",
+   "full_name": "서울특별시 마포구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-mapo",
+   "measured_leaf_count": 7,
+   "questions": {
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--seoul-mapo",
+     "text": "마포 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-mapo",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "401ba8d10e",
+       "slug": "준오헤어-마포공덕점-seoul-mapo",
+       "name": "준오헤어 마포공덕점",
+       "score": 34.8,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 15,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "준오헤어 마포공덕점 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/준오헤어-마포공덕점-seoul-mapo",
+       "order": 1
+      },
+      {
+       "id": "5c1eb95859",
+       "slug": "보그헤어-로윈마포공덕점-seoul-mapo",
+       "name": "보그헤어 로윈마포공덕점",
+       "score": 22.2,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 11,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "보그헤어 로윈마포공덕점 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "보그헤어 로윈마포공덕점 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/보그헤어-로윈마포공덕점-seoul-mapo",
+       "order": 2
+      },
+      {
+       "id": "f2385c92ac",
+       "slug": "카이정헤어-마포공덕역점-seoul-mapo",
+       "name": "카이정헤어 마포공덕역점",
+       "score": 18.7,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "카이정헤어 마포공덕역점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "카이정헤어 마포공덕역점 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "카이정헤어 마포공덕역점 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/카이정헤어-마포공덕역점-seoul-mapo",
+       "order": 3
+      }
+     ]
+    },
+    "places-flowers": {
+     "slug": "places-flowers--seoul-mapo",
+     "text": "마포 꽃집 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-flowers--seoul-mapo",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "4ac48fdf7c",
+       "slug": "소호앤노호-마포점-seoul-mapo",
+       "name": "소호앤노호 마포점",
+       "score": 23.3,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 15,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "소호앤노호 마포점 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "소호앤노호 마포점 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/소호앤노호-마포점-seoul-mapo",
+       "order": 1
+      },
+      {
+       "id": "7d0023b3cc",
+       "slug": "호노보노-seoul-mapo",
+       "name": "호노보노",
+       "score": 22.0,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 11,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "호노보노 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "호노보노 관련 페이지 (instagram.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/호노보노-seoul-mapo",
+       "order": 2
+      },
+      {
+       "id": "b638e0336c",
+       "slug": "플로라운지-홍대점-seoul-mapo",
+       "name": "플로라운지 홍대점",
+       "score": 20.7,
+       "named_count": 1,
+       "models_total": 6,
+       "mentions_4w": 2,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "플로라운지 홍대점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "플로라운지 홍대점 관련 페이지 (instagram.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/플로라운지-홍대점-seoul-mapo",
+       "order": 3
+      }
+     ]
+    },
+    "places-photo-studio": {
+     "slug": "places-photo-studio--seoul-mapo",
+     "text": "마포 사진관 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-photo-studio--seoul-mapo",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "6090d1c75f",
+       "slug": "블랑무드-seoul-mapo",
+       "name": "블랑무드",
+       "score": 20.7,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 24,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "블랑무드 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/블랑무드-seoul-mapo",
+       "order": 1
+      },
+      {
+       "id": "ba9504ac06",
+       "slug": "피엔스튜디오-홍대점-seoul-mapo",
+       "name": "피엔스튜디오 홍대점",
+       "score": 19.5,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "피엔스튜디오 홍대점 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "피엔스튜디오 홍대점 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/피엔스튜디오-홍대점-seoul-mapo",
+       "order": 2
+      },
+      {
+       "id": "fc904aa436",
+       "slug": "맑은날-사진관-seoul-mapo",
+       "name": "맑은날 사진관",
+       "score": 16.5,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 11,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "맑은날 사진관 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "맑은날 사진관 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "맑은날 사진관 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/맑은날-사진관-seoul-mapo",
+       "order": 3
+      }
+     ]
+    },
+    "places-dining-korean": {
+     "slug": "places-dining-korean--seoul-mapo",
+     "text": "마포 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--seoul-mapo",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "d05469e776",
+       "slug": "조선초가한끼-마포점-seoul-mapo",
+       "name": "조선초가한끼 마포점",
+       "score": 37.4,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 16,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "조선초가한끼 마포점 관련 페이지 (naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/조선초가한끼-마포점-seoul-mapo",
+       "order": 1
+      },
+      {
+       "id": "c6b48fe362",
+       "slug": "마포나루-아크로점-seoul-mapo",
+       "name": "마포나루 아크로점",
+       "score": 28.8,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "마포나루 아크로점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "마포나루 아크로점 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "마포나루 아크로점 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/마포나루-아크로점-seoul-mapo",
+       "order": 2
+      },
+      {
+       "id": "79f72d0583",
+       "slug": "마포옥-seoul-mapo",
+       "name": "마포옥",
+       "score": 27.5,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 3,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "마포옥 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "마포옥 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "마포옥 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/마포옥-seoul-mapo",
+       "order": 3
+      }
+     ]
+    },
+    "places-dining-best": {
+     "slug": "places-dining-best--seoul-mapo",
+     "text": "마포 맛집 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-best--seoul-mapo",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "d0f26094dc",
+       "slug": "월화식당-마포본점-seoul-mapo",
+       "name": "월화식당 마포본점",
+       "score": 34.8,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 13,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "월화식당 마포본점 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "월화식당 마포본점 관련 페이지 (instagram.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/월화식당-마포본점-seoul-mapo",
+       "order": 1
+      },
+      {
+       "id": "cedcf9f333",
+       "slug": "진대감-마포점-seoul-mapo",
+       "name": "진대감 마포점",
+       "score": 22.3,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 13,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "진대감 마포점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "진대감 마포점 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/진대감-마포점-seoul-mapo",
+       "order": 2
+      },
+      {
+       "id": "e2acd1d063",
+       "slug": "마포옥-seoul-mapo",
+       "name": "마포옥",
+       "score": 19.7,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 5,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "마포옥 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/마포옥-seoul-mapo",
+       "order": 3
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--seoul-mapo",
+     "text": "마포 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--seoul-mapo",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "4876b646d5",
+       "slug": "프릳츠-도화점-seoul-mapo",
+       "name": "프릳츠 도화점",
+       "score": 62.9,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 20,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "프릳츠 도화점 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/프릳츠-도화점-seoul-mapo",
+       "order": 1
+      },
+      {
+       "id": "6e7be87b55",
+       "slug": "채그로-seoul-mapo",
+       "name": "채그로",
+       "score": 21.3,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 12,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "채그로 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/채그로-seoul-mapo",
+       "order": 2
+      },
+      {
+       "id": "676dff177f",
+       "slug": "환대커피워크-seoul-mapo",
+       "name": "환대커피워크",
+       "score": 19.4,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 6,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "환대커피워크 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/환대커피워크-seoul-mapo",
+       "order": 3
+      }
+     ]
+    },
+    "services-beauty-skincare": {
+     "slug": "services-beauty-skincare--seoul-mapo",
+     "text": "마포 피부관리샵 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-skincare--seoul-mapo",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "fd185370a3",
+       "slug": "공덕-피부관리-스킨핏-헤드스파-마포공덕점-seoul-mapo",
+       "name": "공덕 피부관리 스킨핏 헤드스파 마포공덕점",
+       "score": 22.8,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "공덕 피부관리 스킨핏 헤드스파 마포공덕점 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "공덕 피부관리 스킨핏 헤드스파 마포공덕점 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "공덕 피부관리 스킨핏 헤드스파 마포공덕점 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/공덕-피부관리-스킨핏-헤드스파-마포공덕점-seoul-mapo",
+       "order": 1
+      },
+      {
+       "id": "ad00075ea3",
+       "slug": "로이에스테틱-seoul-mapo",
+       "name": "로이에스테틱",
+       "score": 17.9,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 12,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "로이에스테틱 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "로이에스테틱 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "로이에스테틱 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/로이에스테틱-seoul-mapo",
+       "order": 2
+      },
+      {
+       "id": "c702755d25",
+       "slug": "타임리스피부과의원-마포점-seoul-mapo",
+       "name": "타임리스피부과의원 마포점",
+       "score": 14.9,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 12,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "타임리스피부과의원 마포점 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "타임리스피부과의원 마포점 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "타임리스피부과의원 마포점 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/타임리스피부과의원-마포점-seoul-mapo",
+       "order": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-seoul-mokdong",
+   "slug": "seoul-mokdong",
+   "name_ko": "목동",
+   "full_name": "서울특별시 양천구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-mokdong",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-sadang",
+   "slug": "seoul-sadang",
+   "name_ko": "사당",
+   "full_name": "서울특별시 동작구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-sadang",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-seocho",
+   "slug": "seoul-seocho",
+   "name_ko": "서초",
+   "full_name": "서울특별시 서초구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-seocho",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-seongbuk",
+   "slug": "seoul-seongbuk",
+   "name_ko": "성북",
+   "full_name": "서울특별시 성북구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-seongbuk",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-seongsu",
+   "slug": "seoul-seongsu",
+   "name_ko": "성수",
+   "full_name": "서울특별시 성동구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-seongsu",
+   "measured_leaf_count": 4,
+   "questions": {
+    "places-dining-korean": {
+     "slug": "places-dining-korean--seoul-seongsu",
+     "text": "성수 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--seoul-seongsu",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "162bb87544",
+       "slug": "난포-seoul-seongsu",
+       "name": "난포",
+       "score": 36.2,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 12,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "난포 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "난포 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "난포 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/난포-seoul-seongsu",
+       "order": 1
+      },
+      {
+       "id": "520f954acd",
+       "slug": "성수-옥집-seoul-seongsu",
+       "name": "성수 옥집",
+       "score": 22.4,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 3,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "성수 옥집 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "성수 옥집 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/성수-옥집-seoul-seongsu",
+       "order": 2
+      },
+      {
+       "id": "7e078bc809",
+       "slug": "할머니의-레시피-seoul-seongsu",
+       "name": "할머니의 레시피",
+       "score": 19.1,
+       "named_count": 1,
+       "models_total": 6,
+       "mentions_4w": 1,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "할머니의 레시피 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "할머니의 레시피 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/할머니의-레시피-seoul-seongsu",
+       "order": 3
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--seoul-seongsu",
+     "text": "성수 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--seoul-seongsu",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "9c7c6488d1",
+       "slug": "대림창고-seoul-seongsu",
+       "name": "대림창고",
+       "score": 44.7,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 14,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "대림창고 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/대림창고-seoul-seongsu",
+       "order": 1
+      },
+      {
+       "id": "da2dfd6b97",
+       "slug": "어니언-성수-seoul-seongsu",
+       "name": "어니언 성수",
+       "score": 27.5,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 12,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "어니언 성수 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/어니언-성수-seoul-seongsu",
+       "order": 2
+      },
+      {
+       "id": "19996283b9",
+       "slug": "사이렌-커피-seoul-seongsu",
+       "name": "사이렌 커피",
+       "score": 13.8,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 9,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "사이렌 커피 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "사이렌 커피 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "사이렌 커피 관련 페이지 (blog.naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/사이렌-커피-seoul-seongsu",
+       "order": 3
+      }
+     ]
+    },
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--seoul-seongsu",
+     "text": "성수 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-seongsu",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "b2d92ef498",
+       "slug": "차홍룸-서울숲점-seoul-seongsu",
+       "name": "차홍룸 서울숲점",
+       "score": 28.4,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 22,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "차홍룸 서울숲점 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "차홍룸 서울숲점 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/차홍룸-서울숲점-seoul-seongsu",
+       "order": 1
+      },
+      {
+       "id": "2287ddcc94",
+       "slug": "성수-헤어-살롱-seoul-seongsu",
+       "name": "성수 헤어 살롱",
+       "score": 17.6,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 4,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "성수 헤어 살롱 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "성수 헤어 살롱 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "성수 헤어 살롱 관련 페이지 (blog.naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/성수-헤어-살롱-seoul-seongsu",
+       "order": 2
+      }
+     ]
+    },
+    "places-flowers": {
+     "slug": "places-flowers--seoul-seongsu",
+     "text": "성수 꽃집 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-flowers--seoul-seongsu",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "b938fdfdd1",
+       "slug": "성수-플라워-마켓-seoul-seongsu",
+       "name": "성수 플라워 마켓",
+       "score": 16.9,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 15,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "성수 플라워 마켓 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "성수 플라워 마켓 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/성수-플라워-마켓-seoul-seongsu",
+       "order": 1
+      },
+      {
+       "id": "9ac3d33323",
+       "slug": "꽃집-봄-seoul-seongsu",
+       "name": "꽃집 봄",
+       "score": 12.8,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 14,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "꽃집 봄 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/꽃집-봄-seoul-seongsu",
+       "order": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-seoul-songpa",
+   "slug": "seoul-songpa",
+   "name_ko": "송파",
+   "full_name": "서울특별시 송파구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-songpa",
+   "measured_leaf_count": 4,
+   "questions": {
+    "places-dining-korean": {
+     "slug": "places-dining-korean--seoul-songpa",
+     "text": "송파 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--seoul-songpa",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "99c9b24e1b",
+       "slug": "본디-seoul-songpa",
+       "name": "본디",
+       "score": 31.8,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 11,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "본디 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "본디 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/본디-seoul-songpa",
+       "order": 1
+      },
+      {
+       "id": "a37014e61c",
+       "slug": "송파-동래집-seoul-songpa",
+       "name": "송파 동래집",
+       "score": 22.1,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 11,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "송파 동래집 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/송파-동래집-seoul-songpa",
+       "order": 2
+      },
+      {
+       "id": "1c18fd74d9",
+       "slug": "돌고래솥-seoul-songpa",
+       "name": "돌고래솥",
+       "score": 16.3,
+       "named_count": 1,
+       "models_total": 6,
+       "mentions_4w": 2,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "돌고래솥 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/돌고래솥-seoul-songpa",
+       "order": 3
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--seoul-songpa",
+     "text": "송파 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--seoul-songpa",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "0049a1f595",
+       "slug": "아키비스트-송파점-seoul-songpa",
+       "name": "아키비스트 송파점",
+       "score": 26.7,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 25,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "아키비스트 송파점 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/아키비스트-송파점-seoul-songpa",
+       "order": 1
+      },
+      {
+       "id": "a329d52999",
+       "slug": "라피네-잠실-seoul-songpa",
+       "name": "라피네 잠실",
+       "score": 19.2,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "라피네 잠실 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "라피네 잠실 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/라피네-잠실-seoul-songpa",
+       "order": 2
+      },
+      {
+       "id": "d9df6f4e45",
+       "slug": "브런치카페-온-seoul-songpa",
+       "name": "브런치카페 온",
+       "score": 13.0,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 8,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "브런치카페 온 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "브런치카페 온 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "브런치카페 온 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/브런치카페-온-seoul-songpa",
+       "order": 3
+      }
+     ]
+    },
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--seoul-songpa",
+     "text": "송파 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-songpa",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "a21d9081e8",
+       "slug": "무이-송파점-seoul-songpa",
+       "name": "무이 송파점",
+       "score": 24.9,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 19,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "무이 송파점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "무이 송파점 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/무이-송파점-seoul-songpa",
+       "order": 1
+      },
+      {
+       "id": "11eb9ea2d1",
+       "slug": "준오헤어-잠실점-seoul-songpa",
+       "name": "준오헤어 잠실점",
+       "score": 21.5,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 9,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "준오헤어 잠실점 관련 페이지 (naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/준오헤어-잠실점-seoul-songpa",
+       "order": 2
+      },
+      {
+       "id": "bb11ddf6bc",
+       "slug": "살롱드왈츠-seoul-songpa",
+       "name": "살롱드왈츠",
+       "score": 15.8,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 15,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "살롱드왈츠 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "살롱드왈츠 관련 페이지 (instagram.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/살롱드왈츠-seoul-songpa",
+       "order": 3
+      }
+     ]
+    },
+    "places-photo-studio": {
+     "slug": "places-photo-studio--seoul-songpa",
+     "text": "송파 사진관 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-photo-studio--seoul-songpa",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "309e3c111d",
+       "slug": "스튜디오-그날-잠실-seoul-songpa",
+       "name": "스튜디오 그날 잠실",
+       "score": 18.3,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 15,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "스튜디오 그날 잠실 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "스튜디오 그날 잠실 관련 페이지 (instagram.com)",
+         "responses": 2
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "스튜디오 그날 잠실 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/스튜디오-그날-잠실-seoul-songpa",
+       "order": 1
+      },
+      {
+       "id": "3c8a5e10df",
+       "slug": "사진관-오늘-seoul-songpa",
+       "name": "사진관 오늘",
+       "score": 14.7,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 8,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "사진관 오늘 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "사진관 오늘 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/사진관-오늘-seoul-songpa",
+       "order": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-seoul-suyu",
+   "slug": "seoul-suyu",
+   "name_ko": "수유",
+   "full_name": "서울특별시 강북구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-suyu",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-sillim",
+   "slug": "seoul-sillim",
+   "name_ko": "신림",
+   "full_name": "서울특별시 관악구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-sillim",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-sinchon",
+   "slug": "seoul-sinchon",
+   "name_ko": "신촌",
+   "full_name": "서울특별시 서대문구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-sinchon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-yeongdeungpo",
+   "slug": "seoul-yeongdeungpo",
+   "name_ko": "영등포",
+   "full_name": "서울특별시 영등포구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-yeongdeungpo",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-yongsan",
+   "slug": "seoul-yongsan",
+   "name_ko": "용산",
+   "full_name": "서울특별시 용산구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-yongsan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-eunpyeong",
+   "slug": "seoul-eunpyeong",
+   "name_ko": "은평",
+   "full_name": "서울특별시 은평구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-eunpyeong",
+   "measured_leaf_count": 3,
+   "questions": {
+    "places-dining-korean": {
+     "slug": "places-dining-korean--seoul-eunpyeong",
+     "text": "은평 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--seoul-eunpyeong",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "a79c1befca",
+       "slug": "육쯥-녹번점-seoul-eunpyeong",
+       "name": "육쯥 녹번점",
+       "score": 29.6,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 7,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "육쯥 녹번점 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "육쯥 녹번점 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/육쯥-녹번점-seoul-eunpyeong",
+       "order": 1
+      },
+      {
+       "id": "bcb1de5634",
+       "slug": "은평-장터국밥-seoul-eunpyeong",
+       "name": "은평 장터국밥",
+       "score": 18.4,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 13,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "은평 장터국밥 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "은평 장터국밥 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/은평-장터국밥-seoul-eunpyeong",
+       "order": 2
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--seoul-eunpyeong",
+     "text": "은평 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--seoul-eunpyeong",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "6b97a7ac7a",
+       "slug": "1인1잔-seoul-eunpyeong",
+       "name": "1인1잔",
+       "score": 33.1,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 6,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "1인1잔 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "1인1잔 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "1인1잔 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/1인1잔-seoul-eunpyeong",
+       "order": 1
+      },
+      {
+       "id": "5b1cf3db2f",
+       "slug": "연신내-로스터리-seoul-eunpyeong",
+       "name": "연신내 로스터리",
+       "score": 14.9,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 8,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "연신내 로스터리 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "연신내 로스터리 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "연신내 로스터리 관련 페이지 (blog.naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/연신내-로스터리-seoul-eunpyeong",
+       "order": 2
+      }
+     ]
+    },
+    "services-beauty-skincare": {
+     "slug": "services-beauty-skincare--seoul-eunpyeong",
+     "text": "은평 피부관리샵 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-skincare--seoul-eunpyeong",
+     "entity_count": 1,
+     "entities": [
+      {
+       "id": "752af48fc3",
+       "slug": "은평-피부관리-하람-seoul-eunpyeong",
+       "name": "은평 피부관리 하람",
+       "score": 15.3,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 8,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "은평 피부관리 하람 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "은평 피부관리 하람 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "은평 피부관리 하람 관련 페이지 (blog.naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/은평-피부관리-하람-seoul-eunpyeong",
+       "order": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-seoul-euljiro",
+   "slug": "seoul-euljiro",
+   "name_ko": "을지로",
+   "full_name": "서울특별시 중구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-euljiro",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-jongno",
+   "slug": "seoul-jongno",
+   "name_ko": "종로",
+   "full_name": "서울특별시 종로구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-jongno",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-jungnang",
+   "slug": "seoul-jungnang",
+   "name_ko": "중랑",
+   "full_name": "서울특별시 중랑구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-jungnang",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-seoul-cheongnyangni",
+   "slug": "seoul-cheongnyangni",
+   "name_ko": "청량리",
+   "full_name": "서울특별시 동대문구",
+   "level": "district",
+   "sido": "서울",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/seoul-cheongnyangni",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-busan",
+   "slug": "busan",
+   "name_ko": "부산 전체",
+   "full_name": "부산광역시",
+   "level": "sido",
+   "sido": "부산",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/busan",
+   "measured_leaf_count": 3,
+   "questions": {
+    "places-dining-korean": {
+     "slug": "places-dining-korean--busan",
+     "text": "부산 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--busan",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "40f98df8b7",
+       "slug": "합천국밥집-busan",
+       "name": "합천국밥집",
+       "score": 27.3,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 12,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "합천국밥집 관련 페이지 (naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/합천국밥집-busan",
+       "order": 1
+      },
+      {
+       "id": "59a6e5a466",
+       "slug": "부산-돼지국밥-원조-busan",
+       "name": "부산 돼지국밥 원조",
+       "score": 21.6,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 4,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "부산 돼지국밥 원조 관련 페이지 (naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/부산-돼지국밥-원조-busan",
+       "order": 2
+      },
+      {
+       "id": "63b7911497",
+       "slug": "해운대-밀면-busan",
+       "name": "해운대 밀면",
+       "score": 15.2,
+       "named_count": 1,
+       "models_total": 6,
+       "mentions_4w": 1,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "해운대 밀면 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "해운대 밀면 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/해운대-밀면-busan",
+       "order": 3
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--busan",
+     "text": "부산 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--busan",
+     "entity_count": 3,
+     "entities": [
+      {
+       "id": "b760b704f3",
+       "slug": "웨이브온커피-busan",
+       "name": "웨이브온커피",
+       "score": 24.1,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 16,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "웨이브온커피 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "웨이브온커피 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "웨이브온커피 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/웨이브온커피-busan",
+       "order": 1
+      },
+      {
+       "id": "73eb22131f",
+       "slug": "모모스커피-busan",
+       "name": "모모스커피",
+       "score": 19.8,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "모모스커피 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "모모스커피 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/모모스커피-busan",
+       "order": 2
+      },
+      {
+       "id": "41b130c753",
+       "slug": "커피-스탠다드-부산-busan",
+       "name": "커피 스탠다드 부산",
+       "score": 12.4,
+       "named_count": 2,
+       "models_total": 6,
+       "mentions_4w": 9,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "커피 스탠다드 부산 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "커피 스탠다드 부산 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "커피 스탠다드 부산 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/커피-스탠다드-부산-busan",
+       "order": 3
+      }
+     ]
+    },
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--busan",
+     "text": "부산 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--busan",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "81f0d1e0bf",
+       "slug": "준오헤어-서면역점-busan",
+       "name": "준오헤어 서면역점",
+       "score": 26.5,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 15,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "준오헤어 서면역점 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "준오헤어 서면역점 관련 페이지 (instagram.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/준오헤어-서면역점-busan",
+       "order": 1
+      },
+      {
+       "id": "0d58b7d567",
+       "slug": "살롱-봄-서면-busan",
+       "name": "살롱 봄 서면",
+       "score": 16.2,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 17,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "살롱 봄 서면 관련 페이지 (naver.com)",
+         "responses": 2
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "살롱 봄 서면 관련 페이지 (instagram.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/살롱-봄-서면-busan",
+       "order": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-busan-seomyeon",
+   "slug": "busan-seomyeon",
+   "name_ko": "서면",
+   "full_name": "부산광역시 부산진구",
+   "level": "sigungu",
+   "sido": "부산",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/busan-seomyeon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-busan-haeundae",
+   "slug": "busan-haeundae",
+   "name_ko": "해운대",
+   "full_name": "부산광역시 해운대구",
+   "level": "sigungu",
+   "sido": "부산",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/busan-haeundae",
+   "measured_leaf_count": 3,
+   "questions": {
+    "places-dining-korean": {
+     "slug": "places-dining-korean--busan-haeundae",
+     "text": "해운대 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--busan-haeundae",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "f7833c1a8b",
+       "slug": "금수복국-해운대본점-busan-haeundae",
+       "name": "금수복국 해운대본점",
+       "score": 30.1,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 7,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "금수복국 해운대본점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "금수복국 해운대본점 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "금수복국 해운대본점 관련 페이지 (blog.naver.com)",
+         "responses": 1
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/금수복국-해운대본점-busan-haeundae",
+       "order": 1
+      },
+      {
+       "id": "22903a122f",
+       "slug": "해운대-원조국밥-busan-haeundae",
+       "name": "해운대 원조국밥",
+       "score": 17.7,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 16,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "해운대 원조국밥 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/해운대-원조국밥-busan-haeundae",
+       "order": 2
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--busan-haeundae",
+     "text": "해운대 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--busan-haeundae",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "453894fad3",
+       "slug": "모모스커피-마린시티점-busan-haeundae",
+       "name": "모모스커피 마린시티점",
+       "score": 33.6,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 14,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "모모스커피 마린시티점 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/모모스커피-마린시티점-busan-haeundae",
+       "order": 1
+      },
+      {
+       "id": "c94f446ac0",
+       "slug": "해운대-로스터-busan-haeundae",
+       "name": "해운대 로스터",
+       "score": 14.0,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "해운대 로스터 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "해운대 로스터 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "해운대 로스터 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/해운대-로스터-busan-haeundae",
+       "order": 2
+      }
+     ]
+    },
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--busan-haeundae",
+     "text": "해운대 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--busan-haeundae",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "ada4163201",
+       "slug": "마노드제이미-해운대-마린시티점-busan-haeundae",
+       "name": "마노드제이미 해운대 마린시티점",
+       "score": 22.3,
+       "named_count": 6,
+       "models_total": 6,
+       "mentions_4w": 16,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "마노드제이미 해운대 마린시티점 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/마노드제이미-해운대-마린시티점-busan-haeundae",
+       "order": 1
+      },
+      {
+       "id": "b93d94717e",
+       "slug": "살롱-드-해운대-busan-haeundae",
+       "name": "살롱 드 해운대",
+       "score": 13.4,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 16,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "살롱 드 해운대 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "살롱 드 해운대 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "살롱 드 해운대 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/살롱-드-해운대-busan-haeundae",
+       "order": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-daegu",
+   "slug": "daegu",
+   "name_ko": "대구 전체",
+   "full_name": "대구광역시",
+   "level": "sido",
+   "sido": "대구",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/daegu",
+   "measured_leaf_count": 3,
+   "questions": {
+    "places-dining-korean": {
+     "slug": "places-dining-korean--daegu",
+     "text": "대구 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--daegu",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "fd1d350592",
+       "slug": "페어링테이블-daegu",
+       "name": "페어링테이블",
+       "score": 28.8,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 9,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "페어링테이블 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/페어링테이블-daegu",
+       "order": 1
+      },
+      {
+       "id": "75a432cb71",
+       "slug": "대구-국밥집-daegu",
+       "name": "대구 국밥집",
+       "score": 18.2,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 17,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "대구 국밥집 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/대구-국밥집-daegu",
+       "order": 2
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--daegu",
+     "text": "대구 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--daegu",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "1843d4496e",
+       "slug": "니드오-daegu",
+       "name": "니드오",
+       "score": 24.9,
+       "named_count": 1,
+       "models_total": 6,
+       "mentions_4w": 2,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "니드오 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/니드오-daegu",
+       "order": 1
+      },
+      {
+       "id": "4772c5f350",
+       "slug": "대구-커피랩-daegu",
+       "name": "대구 커피랩",
+       "score": 13.1,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 19,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "대구 커피랩 관련 페이지 (naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/대구-커피랩-daegu",
+       "order": 2
+      }
+     ]
+    },
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--daegu",
+     "text": "대구 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--daegu",
+     "entity_count": 1,
+     "entities": [
+      {
+       "id": "3877aaa882",
+       "slug": "살롱드부래미-범어점-daegu",
+       "name": "살롱드부래미 범어점",
+       "score": 23.3,
+       "named_count": 3,
+       "models_total": 6,
+       "mentions_4w": 13,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "살롱드부래미 범어점 관련 페이지 (naver.com)",
+         "responses": 1
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "살롱드부래미 범어점 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "살롱드부래미 범어점 관련 페이지 (blog.naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/살롱드부래미-범어점-daegu",
+       "order": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-daegu-suseong",
+   "slug": "daegu-suseong",
+   "name_ko": "수성구",
+   "full_name": "대구광역시 수성구",
+   "level": "sigungu",
+   "sido": "대구",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/daegu-suseong",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-incheon",
+   "slug": "incheon",
+   "name_ko": "인천 전체",
+   "full_name": "인천광역시",
+   "level": "sido",
+   "sido": "인천",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/incheon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-incheon-bupyeong",
+   "slug": "incheon-bupyeong",
+   "name_ko": "부평",
+   "full_name": "인천광역시 부평구",
+   "level": "sigungu",
+   "sido": "인천",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/incheon-bupyeong",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-incheon-songdo",
+   "slug": "incheon-songdo",
+   "name_ko": "송도",
+   "full_name": "인천광역시 연수구",
+   "level": "sigungu",
+   "sido": "인천",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/incheon-songdo",
+   "measured_leaf_count": 3,
+   "questions": {
+    "places-dining-korean": {
+     "slug": "places-dining-korean--incheon-songdo",
+     "text": "송도 한식당 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining-korean--incheon-songdo",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "28acd8a8e6",
+       "slug": "밥상편지-송도점-incheon-songdo",
+       "name": "밥상편지 송도점",
+       "score": 29.8,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 12,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "밥상편지 송도점 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "밥상편지 송도점 관련 페이지 (instagram.com)",
+         "responses": 2
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "밥상편지 송도점 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/밥상편지-송도점-incheon-songdo",
+       "order": 1
+      },
+      {
+       "id": "009c4b2b1c",
+       "slug": "송도-국수집-incheon-songdo",
+       "name": "송도 국수집",
+       "score": 15.6,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 21,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "송도 국수집 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "송도 국수집 관련 페이지 (instagram.com)",
+         "responses": 1
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "송도 국수집 관련 페이지 (blog.naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/송도-국수집-incheon-songdo",
+       "order": 2
+      }
+     ]
+    },
+    "places-cafes": {
+     "slug": "places-cafes--incheon-songdo",
+     "text": "송도 카페 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--incheon-songdo",
+     "entity_count": 2,
+     "entities": [
+      {
+       "id": "1cfdd2f74f",
+       "slug": "포레스트아웃팅스-송도점-incheon-songdo",
+       "name": "포레스트아웃팅스 송도점",
+       "score": 31.4,
+       "named_count": 4,
+       "models_total": 6,
+       "mentions_4w": 10,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 1,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "포레스트아웃팅스 송도점 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/포레스트아웃팅스-송도점-incheon-songdo",
+       "order": 1
+      },
+      {
+       "id": "7a6cc94725",
+       "slug": "송도-커피독-incheon-songdo",
+       "name": "송도 커피독",
+       "score": 14.4,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 17,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "송도 커피독 관련 페이지 (naver.com)",
+         "responses": 2
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/송도-커피독-incheon-songdo",
+       "order": 2
+      }
+     ]
+    },
+    "services-beauty-hair": {
+     "slug": "services-beauty-hair--incheon-songdo",
+     "text": "송도 미용실 추천해 줘",
+     "week_start": "2026-12-20",
+     "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--incheon-songdo",
+     "entity_count": 1,
+     "entities": [
+      {
+       "id": "36acc73cf4",
+       "slug": "준오헤어-송도센트럴파크점-incheon-songdo",
+       "name": "준오헤어 송도센트럴파크점",
+       "score": 25.7,
+       "named_count": 5,
+       "models_total": 6,
+       "mentions_4w": 19,
+       "trials_4w": 36,
+       "by_model": [
+        {
+         "model_id": "openai/gpt-6-luna",
+         "name": "ChatGPT",
+         "named": true,
+         "mentions": 4,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-briefing",
+         "name": "네이버 AI 브리핑",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "anthropic/claude-haiku-5.5",
+         "name": "Claude",
+         "named": true,
+         "mentions": 3,
+         "trials": 6
+        },
+        {
+         "model_id": "google/gemini-3.5-flash-lite",
+         "name": "Gemini",
+         "named": true,
+         "mentions": 5,
+         "trials": 6
+        },
+        {
+         "model_id": "google/ai-overviews",
+         "name": "구글 AI 개요",
+         "named": true,
+         "mentions": 2,
+         "trials": 6
+        },
+        {
+         "model_id": "naver/ai-tab",
+         "name": "네이버 AI탭",
+         "named": false,
+         "mentions": 0,
+         "trials": 6
+        }
+       ],
+       "citations": [
+        {
+         "domain": "naver.com",
+         "url": "https://naver.com",
+         "title": "준오헤어 송도센트럴파크점 관련 페이지 (naver.com)",
+         "responses": 3
+        },
+        {
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com",
+         "title": "준오헤어 송도센트럴파크점 관련 페이지 (instagram.com)",
+         "responses": 3
+        },
+        {
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com",
+         "title": "준오헤어 송도센트럴파크점 관련 페이지 (blog.naver.com)",
+         "responses": 3
+        }
+       ],
+       "genrank_url": "https://www.genrank.com/ko-kr/e/준오헤어-송도센트럴파크점-incheon-songdo",
+       "order": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "demo-gwangju",
+   "slug": "gwangju",
+   "name_ko": "광주 전체",
+   "full_name": "광주광역시",
+   "level": "sido",
+   "sido": "광주",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gwangju",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gwangju-sangmu",
+   "slug": "gwangju-sangmu",
+   "name_ko": "상무지구",
+   "full_name": "광주광역시 서구",
+   "level": "sigungu",
+   "sido": "광주",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gwangju-sangmu",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-daejeon",
+   "slug": "daejeon",
+   "name_ko": "대전 전체",
+   "full_name": "대전광역시",
+   "level": "sido",
+   "sido": "대전",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/daejeon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-daejeon-dunsan",
+   "slug": "daejeon-dunsan",
+   "name_ko": "둔산",
+   "full_name": "대전광역시 서구",
+   "level": "sigungu",
+   "sido": "대전",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/daejeon-dunsan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-ulsan",
+   "slug": "ulsan",
+   "name_ko": "울산 전체",
+   "full_name": "울산광역시",
+   "level": "sido",
+   "sido": "울산",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/ulsan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-sejong",
+   "slug": "sejong",
+   "name_ko": "세종 전체",
+   "full_name": "세종특별자치시",
+   "level": "sido",
+   "sido": "세종",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/sejong",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-gwangmyeong",
+   "slug": "gg-gwangmyeong",
+   "name_ko": "광명",
+   "full_name": "경기도 광명시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-gwangmyeong",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-guri",
+   "slug": "gg-guri",
+   "name_ko": "구리",
+   "full_name": "경기도 구리시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-guri",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-gimpo",
+   "slug": "gg-gimpo",
+   "name_ko": "김포",
+   "full_name": "경기도 김포시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-gimpo",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-dasan",
+   "slug": "gg-dasan",
+   "name_ko": "다산",
+   "full_name": "경기도 남양주시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-dasan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-dongtan",
+   "slug": "gg-dongtan",
+   "name_ko": "동탄",
+   "full_name": "경기도 화성시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-dongtan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-bucheon",
+   "slug": "gg-bucheon",
+   "name_ko": "부천",
+   "full_name": "경기도 부천시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-bucheon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-bundang",
+   "slug": "gg-bundang",
+   "name_ko": "분당",
+   "full_name": "경기도 성남시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-bundang",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-sanbon",
+   "slug": "gg-sanbon",
+   "name_ko": "산본",
+   "full_name": "경기도 군포시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-sanbon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-suwon",
+   "slug": "gg-suwon",
+   "name_ko": "수원",
+   "full_name": "경기도 수원시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-suwon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-siheung",
+   "slug": "gg-siheung",
+   "name_ko": "시흥",
+   "full_name": "경기도 시흥시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-siheung",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-ansan",
+   "slug": "gg-ansan",
+   "name_ko": "안산",
+   "full_name": "경기도 안산시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-ansan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-yongin",
+   "slug": "gg-yongin",
+   "name_ko": "용인",
+   "full_name": "경기도 용인시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-yongin",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-uijeongbu",
+   "slug": "gg-uijeongbu",
+   "name_ko": "의정부",
+   "full_name": "경기도 의정부시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-uijeongbu",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-ilsan",
+   "slug": "gg-ilsan",
+   "name_ko": "일산",
+   "full_name": "경기도 고양시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-ilsan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-paju",
+   "slug": "gg-paju",
+   "name_ko": "파주",
+   "full_name": "경기도 파주시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-paju",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-pyeongchon",
+   "slug": "gg-pyeongchon",
+   "name_ko": "평촌",
+   "full_name": "경기도 안양시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-pyeongchon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-pyeongtaek",
+   "slug": "gg-pyeongtaek",
+   "name_ko": "평택",
+   "full_name": "경기도 평택시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-pyeongtaek",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gg-hanam",
+   "slug": "gg-hanam",
+   "name_ko": "하남",
+   "full_name": "경기도 하남시",
+   "level": "sigungu",
+   "sido": "경기",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gg-hanam",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gw-gangneung",
+   "slug": "gw-gangneung",
+   "name_ko": "강릉",
+   "full_name": "강원특별자치도 강릉시",
+   "level": "sigungu",
+   "sido": "강원",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gw-gangneung",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gw-wonju",
+   "slug": "gw-wonju",
+   "name_ko": "원주",
+   "full_name": "강원특별자치도 원주시",
+   "level": "sigungu",
+   "sido": "강원",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gw-wonju",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gw-chuncheon",
+   "slug": "gw-chuncheon",
+   "name_ko": "춘천",
+   "full_name": "강원특별자치도 춘천시",
+   "level": "sigungu",
+   "sido": "강원",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gw-chuncheon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-cb-cheongju",
+   "slug": "cb-cheongju",
+   "name_ko": "청주",
+   "full_name": "충청북도 청주시",
+   "level": "sigungu",
+   "sido": "충북",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/cb-cheongju",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-cn-asan",
+   "slug": "cn-asan",
+   "name_ko": "아산",
+   "full_name": "충청남도 아산시",
+   "level": "sigungu",
+   "sido": "충남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/cn-asan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-cn-cheonan",
+   "slug": "cn-cheonan",
+   "name_ko": "천안",
+   "full_name": "충청남도 천안시",
+   "level": "sigungu",
+   "sido": "충남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/cn-cheonan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-jb-iksan",
+   "slug": "jb-iksan",
+   "name_ko": "익산",
+   "full_name": "전북특별자치도 익산시",
+   "level": "sigungu",
+   "sido": "전북",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/jb-iksan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-jb-jeonju",
+   "slug": "jb-jeonju",
+   "name_ko": "전주",
+   "full_name": "전북특별자치도 전주시",
+   "level": "sigungu",
+   "sido": "전북",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/jb-jeonju",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-jn-mokpo",
+   "slug": "jn-mokpo",
+   "name_ko": "목포",
+   "full_name": "전라남도 목포시",
+   "level": "sigungu",
+   "sido": "전남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/jn-mokpo",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-jn-suncheon",
+   "slug": "jn-suncheon",
+   "name_ko": "순천",
+   "full_name": "전라남도 순천시",
+   "level": "sigungu",
+   "sido": "전남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/jn-suncheon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-jn-yeosu",
+   "slug": "jn-yeosu",
+   "name_ko": "여수",
+   "full_name": "전라남도 여수시",
+   "level": "sigungu",
+   "sido": "전남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/jn-yeosu",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gb-gumi",
+   "slug": "gb-gumi",
+   "name_ko": "구미",
+   "full_name": "경상북도 구미시",
+   "level": "sigungu",
+   "sido": "경북",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gb-gumi",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gb-pohang",
+   "slug": "gb-pohang",
+   "name_ko": "포항",
+   "full_name": "경상북도 포항시",
+   "level": "sigungu",
+   "sido": "경북",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gb-pohang",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gn-gimhae",
+   "slug": "gn-gimhae",
+   "name_ko": "김해",
+   "full_name": "경상남도 김해시",
+   "level": "sigungu",
+   "sido": "경남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gn-gimhae",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gn-yangsan",
+   "slug": "gn-yangsan",
+   "name_ko": "양산",
+   "full_name": "경상남도 양산시",
+   "level": "sigungu",
+   "sido": "경남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gn-yangsan",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gn-jinju",
+   "slug": "gn-jinju",
+   "name_ko": "진주",
+   "full_name": "경상남도 진주시",
+   "level": "sigungu",
+   "sido": "경남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gn-jinju",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-gn-changwon",
+   "slug": "gn-changwon",
+   "name_ko": "창원",
+   "full_name": "경상남도 창원시",
+   "level": "sigungu",
+   "sido": "경남",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/gn-changwon",
+   "measured_leaf_count": 0,
+   "questions": {}
+  },
+  {
+   "id": "demo-jeju",
+   "slug": "jeju",
+   "name_ko": "제주 전체",
+   "full_name": "제주특별자치도",
+   "level": "sido",
+   "sido": "제주",
+   "published": true,
+   "genrank_url": "https://www.genrank.com/ko-kr/r/jeju",
+   "measured_leaf_count": 0,
+   "questions": {}
+  }
+ ]
+}

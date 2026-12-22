@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" style="padding-bottom:.4rem">
+  <p class="kicker">{{ region.full_name }} · {{ leaf.name_ko }} · 측정 주 {{ meta.week_start }}</p>
+  <h1 style="font-size:clamp(1.7rem,6vw,2.5rem)">“{{ question.text }}”</h1>
+  <p class="lead">GenRank.com이 {{ meta.week_start }} 주에 AI 서비스 {{ models_count }}곳에 이 질문을 물었습니다. 답변에 이름이 나온 <strong>{{ region.name_ko }} {{ leaf.name_ko }} {{ entities|length }}곳</strong>을 이번 주 이름을 낸 AI 수 → {{ window_label }} 언급 횟수 순으로 정리했습니다. 품질·판매 순위는 아닙니다.</p>
+  <div class="chip-row">
+    <a class="chip" href="{{ region.href }}">← {{ region.name_ko }} 졸업식 준비표</a>
+    <a class="chip" href="{{ leaf_region.href }}">{{ leaf.name_ko }} 후보 전체</a>
+    <a class="chip" href="{{ question.genrank_url }}" target="_blank" rel="noopener">GenRank.com 질문 페이지 ↗</a>
+  </div>
+</section>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>순서</th><th>가게</th><th class="num">AI {{ models_count }}곳 중</th><th class="num">{{ window_label }} 언급</th><th>자료</th></tr></thead>
+  <tbody>
+  {% for e in entities %}
+    <tr>
+      <td class="num">{{ "%02d"|format(loop.index) }}</td>
+      <td><a class="cand-name" href="{{ e.href }}">{{ e.name }}</a></td>
+      <td class="num">{{ e.named_count }}곳</td>
+      <td class="num">{{ e.mentions_4w }}회</td>
+      <td><a href="{{ e.genrank_url }}" target="_blank" rel="noopener">GenRank ↗</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="small">질문 원문: “{{ question.text }}” · 지역: {{ region.full_name }} · AI 서비스 {{ models_count }}곳: {{ model_names }} · 방법론 v{{ meta.methodology_version }} · 출처: GenRank.com</p>
+{% endblock %}

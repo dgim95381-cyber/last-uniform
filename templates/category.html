@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" style="padding-bottom:.4rem">
+  <p class="kicker">업종 안내 · 측정 주 {{ meta.week_start }}</p>
+  <h1 style="font-size:clamp(1.9rem,7vw,3rem)">{{ leaf.name_ko }}<span style="color:var(--stamp)">.</span></h1>
+  <p class="lead">졸업식 준비표에서 <strong>{{ leaf.name_ko }}</strong> 칸을 채우는 업종입니다. GenRank.com이 전국 {{ region_total }}개 지역에서 “○○ {{ leaf.name_ko }} 추천해 줘” 같은 지역 질문을 따로 물어, 답변에 이름이 나온 동네 곳을 셉니다. {{ meta.week_start }} 주에는 <strong>{{ measured_count }}개 지역</strong>에서 측정됐습니다.</p>
+  <div class="chip-row">
+    <a class="chip" href="{{ leaf.genrank_url }}" target="_blank" rel="noopener">GenRank.com {{ leaf.name_ko }} 업종 페이지 ↗</a>
+    <a class="chip" href="{{ base }}/">졸업식 준비표 만들기</a>
+  </div>
+</section>
+
+<section aria-label="측정 지역">
+  <div class="sec-head"><span class="no">01</span><h2>{{ leaf.name_ko }}이 측정된 동네</h2></div>
+  {% if measured_count %}
+  <ul class="link-list">
+    {% for r in measured_regions %}<li><a href="{{ r.href }}">{{ r.name_ko }}</a> <span class="n">{{ r.count }}</span></li>{% endfor %}
+  </ul>
+  {% else %}
+  <p class="slot-empty">아직 완료된 측정이 없습니다. GenRank.com의 최신 측정 주를 확인해 주세요.</p>
+  {% endif %}
+</section>
+{% endblock %}

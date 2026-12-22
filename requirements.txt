@@ -1,0 +1,6 @@
+# 빌드·수집에 필요한 것 (사이트 런타임에는 아무 라이브러리도 싣지 않습니다)
+requests>=2.31      # GenRank.com API v2 호출 (fetch_snapshot.py)
+Jinja2>=3.1         # 정적 HTML 템플릿 (build_site.py)
+Pillow>=10.0        # 페이지별 og:image PNG (gen_og.py)
+# 화면 검수(선택): pip install playwright && playwright install chromium
+# playwright>=1.40

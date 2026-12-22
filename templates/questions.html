@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero" style="padding-bottom:.4rem">
+  <p class="kicker">질문별 페이지 · 측정 주 {{ meta.week_start }} · {{ question_count }}개</p>
+  <h1 style="font-size:clamp(1.9rem,7vw,3rem)">“○○ 미용실 추천해 줘”<br>같은 동네 질문들</h1>
+  <p class="lead">GenRank.com이 AI 서비스 {{ models_count }}곳에 실제로 물은 지역 질문 {{ question_count }}개와, 답변에 이름이 나온 동네 곳을 모았습니다. 질문을 누르면 답변 결과 전체를 봅니다.</p>
+  <div class="chip-row"><a class="chip" href="{{ base }}/">졸업식 준비표 만들기</a><a class="chip" href="{{ base }}/r/">동네 목록</a></div>
+</section>
+{% for g in groups %}
+<div class="sido-block">
+  <h3>{{ g.region_name }} <span class="small" style="font-family:var(--mono);font-weight:400">{{ g.full_name }}</span></h3>
+  <ul class="link-list">
+    {% for q in g.questions %}<li><a href="{{ q.href }}">{{ q.text }}</a> <span class="n">{{ q.count }}</span></li>{% endfor %}
+  </ul>
+</div>
+{% endfor %}
+{% endblock %}
